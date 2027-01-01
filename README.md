@@ -260,3 +260,11 @@ A curated set of extra links to complement the roadmap above.
 - **[Databricks Platform SME](https://medium.com/databricks-platform-sme):** Specialized articles on architecture and platform migrations.
 - **[Databricks SQL SME](https://medium.com/@databricks_sql_sme):** Specialized technical articles focused on DBSQL.
 - **[Databricks Community Technical Blog](https://community.databricks.com/t5/technical-blog/bg-p/technical-blog):** Peer-reviewed technical guides and troubleshooting tips from the official community.
+
+## Repository details
+
+- **GitHub:** `youssefmrini/Databricks-learning`
+- **Visibility:** Public
+- **Status:** Active public roadmap for learning Databricks in 2026.
+- **Related:**
+  - Blog source: https://www.nextgenlakehouse.com/blog/databricks-learning-roadmap-2026
