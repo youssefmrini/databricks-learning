@@ -263,7 +263,7 @@ A curated set of extra links to complement the roadmap above.
 
 ## Repository details
 
-- **GitHub:** `youssefmrini/Databricks-learning`
+- **GitHub:** `youssefmrini/databricks-learning`
 - **Visibility:** Public
 - **Status:** Active public roadmap for learning Databricks in 2026.
 - **Related:**
